@@ -8,6 +8,7 @@ This is a simple list of our wishes for the project. * indicates that this was a
 * Integration with GDB debugging*
 * Integration with OpenOCD and JLink*
 * Integration with GIT
+   - ability to neatly pull in a source code project from git / GitHub as a referenced project.
 * Integration with Roslyn
 * Support for .NET Languages (C#)
 * Support Perspex natively and XAML designer.
