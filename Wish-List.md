@@ -1,0 +1,1 @@
+This is a simple list of our wishes for the project. * indicates that this was already achieved in Vital Element Studio.
