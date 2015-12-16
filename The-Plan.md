@@ -9,52 +9,52 @@
 * Port code completion.  [In progress]
 
 * Port auto-formatting integration
-- this will be provided via the language service. Text passed in, list of replacements returned.
+    - this will be provided via the language service. Text passed in, list of replacements returned.
 
 * Add new project formats, with converter for previous format.
-- this will be based on vmk build files.
-- project formats will be programmed to an interface so other project formats can be supported later.
+    - this will be based on vmk build files.
+    - project formats will be programmed to an interface so other project formats can be supported later.
 
 * Add Solution Explorer management features.
-- add/remove folder, file, etc
-- drag/drop operations
-- icons
+    - add/remove folder, file, etc
+    - drag/drop operations
+    - icons
 
 * Add Error list to display diagnostics / syntax errors and warnings
-- this will include hovering over marked text for error.
+    - this will include hovering over marked text for error.
 
 * Integrate Project type as a plugin / extension so custom menus, and dialogs are provided for project configuration.
-- initially this will be standard VEStudio menus, injected when plugin is loaded.
+    - initially this will be standard VEStudio menus, injected when plugin is loaded.
 
 * Integrate Windows tool chains
-GCC, Clang for Windows native and cross for STM32
+    - GCC, Clang for Windows native and cross for STM32
 
 * Integrate platform specific tool chains
-GCC, Clang for Linux and Mac native and cross for STM32
+    - GCC, Clang for Linux and Mac native and cross for STM32
 
 * Project linked to toolchain version
-- Project will automatically download correct version of toolchain.
+    - Project will automatically download correct version of toolchain.
 
 * Port over debugging controls
-- Call Stack
-- Disassembly
-- Watch list
-- locals
-- registers
-- memory view
-- Hover probes - hover over code to query vars, etc in debugger
+    - Call Stack
+    - Disassembly
+    - Watch list
+    - locals
+    - registers
+    - memory view
+    - Hover probes - hover over code to query vars, etc in debugger
 
 * Solution file search
-- Ctrl + p menu, search file names
-- Find in files
-- Replace in files.
+    - Ctrl + p menu, search file names
+    - Find in files
+    - Replace in files.
 
 ## Alpha 2 Release - Expected April 2016
 * Add support for slow / fast update rings.
 * Add support for choosing toolchain installation location.
 * Add support for pinning debug variables.
 * Add project wizards
-- Project templates for project types, like STM32, PIC32, etc
+    - Project templates for project types, like STM32, PIC32, etc
 * Add support for c/c++ refactoring, clang-rename
 * Add c/c++ find all references.
 * Open raw directory... so we can be used as an editor.
