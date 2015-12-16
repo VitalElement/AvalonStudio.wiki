@@ -46,7 +46,7 @@
 
 * Solution file search
     - Ctrl + p menu, search file names
-    - Find in files
+    - Find in files  -- this was the biggest missing feature in VEStudio
     - Replace in files.
 
 ## Alpha 2 Release - Expected April 2016
