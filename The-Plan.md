@@ -49,6 +49,8 @@
     - Find in files  -- this was the biggest missing feature in VEStudio
     - Replace in files.
 
+* Project template for STM32
+
 ## Alpha 2 Release - Expected April 2016
 * Add support for slow / fast update rings.
 * Add support for choosing toolchain installation location.
@@ -58,6 +60,8 @@
 * Add support for c/c++ refactoring, clang-rename
 * Add c/c++ find all references.
 * Open raw directory... so we can be used as an editor.
+* Project template for Raspberry PI Bare metal
+* Project template for BitThunder
 
 ## Beta Release
 * Add support for MSBUILD solution format.
@@ -66,10 +70,12 @@
 * Add support for Perspex Designer.
 * Support for themes, Dark / Light
 * Editor colour scheme / font configurable
+* Add support for LLILUM
+* Project template for Arduino
+* Project template for PIC32
 
 ## Release Candidate
 * Add support for .NET debugger. DB7... MIEngine project might help with this.
-
 
 
 
