@@ -5,6 +5,8 @@ Avalon Studio is a cross-platform IDE.
 Here is an early preview of what is coming.
 ![](https://files.gitter.im/danwalmsley/wXSg/blob)
 
+Here it is running on Ubuntu, the same build also runs on Mac
+![](https://files.gitter.im/VitalElement/AvalonStudio/1iCT/blob)
 
 The project was seeded from the original Windows only VitalElement Studio.
 ![](http://vitalelement.co.uk/AvalonStudio/images/vestudio_demo.gif)
