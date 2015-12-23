@@ -6,7 +6,7 @@ Here is an early preview of what is coming.
 ![](https://files.gitter.im/danwalmsley/wXSg/blob)
 
 Here it is running on Ubuntu, the same build also runs on Mac
-![](https://files.gitter.im/VitalElement/AvalonStudio/1iCT/blob)
+![](https://files.gitter.im/VitalElement/AvalonStudio/B9Vb/blob)
 
 The project was seeded from the original Windows only VitalElement Studio.
 ![](http://vitalelement.co.uk/AvalonStudio/images/vestudio_demo.gif)
