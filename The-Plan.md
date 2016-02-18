@@ -1,4 +1,4 @@
-## Alpha 1 Release - Expected Feb 2016
+## Alpha 1 Release - Expected April 2016
 
 * Build a text editor on Perspex.   [Done]
    - Support for highlighting (foreground and background)
@@ -11,22 +11,22 @@
 * Port auto-formatting integration
     - this will be provided via the language service. Text passed in, list of replacements returned.
 
-* Add new project formats, with converter for previous format.
+* Add new project formats, with converter for previous format. [Done]
     - this will be based on vmk build files.
     - project formats will be programmed to an interface so other project formats can be supported later.
 
-* Add Solution Explorer management features.
+* Add Solution Explorer management features.[In progress]
     - add/remove folder, file, etc
     - drag/drop operations
     - icons
 
-* Add Error list to display diagnostics / syntax errors and warnings
+* Add Error list to display diagnostics / syntax errors and warnings [In Progress]
     - this will include hovering over marked text for error.
 
-* Integrate Project type as a plugin / extension so custom menus, and dialogs are provided for project configuration.
+* Integrate Project type as a plugin / extension so custom menus, and dialogs are provided for project configuration. [In Progress]
     - initially this will be standard VEStudio menus, injected when plugin is loaded.
 
-* Integrate Windows tool chains
+* Integrate Windows tool chains [In Progress]
     - GCC, Clang for Windows native and cross for STM32
 
 * Integrate platform specific tool chains
@@ -49,9 +49,9 @@
     - Find in files  -- this was the biggest missing feature in VEStudio
     - Replace in files.
 
-* Project template for STM32
+* Project template for STM32 [In Progress]
 
-## Alpha 2 Release - Expected April 2016
+## Alpha 2 Release - Expected May 2016
 * Add support for slow / fast update rings.
 * Add support for choosing toolchain installation location.
 * Add support for pinning debug variables.
