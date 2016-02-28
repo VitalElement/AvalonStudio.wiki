@@ -6,16 +6,16 @@
 
 * Build a docking system.   [In progress]
 
-* Port code completion.  [In progress]
+* Port code completion.  [Done]
 
-* Port auto-formatting integration
+* Port auto-formatting integration [Done]
     - this will be provided via the language service. Text passed in, list of replacements returned.
 
 * Add new project formats, with converter for previous format. [Done]
     - this will be based on vmk build files.
     - project formats will be programmed to an interface so other project formats can be supported later.
 
-* Add Solution Explorer management features.[In progress]
+* Add Solution Explorer management features.[Done]
     - add/remove folder, file, etc
     - drag/drop operations
     - icons
