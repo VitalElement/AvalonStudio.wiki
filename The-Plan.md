@@ -1,4 +1,4 @@
-## Alpha 1 Release - Expected April 2016
+## Alpha 1 Release - Expected May 2016
 
 * Build a text editor on Perspex.   [Done]
    - Support for highlighting (foreground and background)
