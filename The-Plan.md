@@ -35,7 +35,7 @@
 * Project linked to toolchain version
     - Project will automatically download correct version of toolchain.
 
-* Port over debugging controls
+* Port over debugging controls [progressing]
     - Call Stack
     - Disassembly
     - Watch list
