@@ -1,4 +1,4 @@
-## Alpha 1 Release - Expected May 2016
+## Beta 1 Release - Expected September 2016
 
 * Build a text editor on Perspex.   [Done]
    - Support for highlighting (foreground and background)
@@ -20,13 +20,13 @@
     - drag/drop operations
     - icons
 
-* Add Error list to display diagnostics / syntax errors and warnings [In Progress]
+* Add Error list to display diagnostics / syntax errors and warnings [Done]
     - this will include hovering over marked text for error.
 
-* Integrate Project type as a plugin / extension so custom menus, and dialogs are provided for project configuration. [In Progress]
+* Integrate Project type as a plugin / extension so custom menus, and dialogs are provided for project configuration. [Done]
     - initially this will be standard VEStudio menus, injected when plugin is loaded.
 
-* Integrate Windows tool chains [In Progress]
+* Integrate Windows tool chains [Done]
     - GCC, Clang for Windows native and cross for STM32
 
 * Integrate platform specific tool chains
@@ -35,7 +35,7 @@
 * Project linked to toolchain version
     - Project will automatically download correct version of toolchain.
 
-* Port over debugging controls [progressing]
+* Port over debugging controls [Almost finished.]
     - Call Stack
     - Disassembly
     - Watch list
@@ -51,7 +51,7 @@
 
 * Project template for STM32 [In Progress]
 
-## Alpha 2 Release - Expected May 2016
+## Beta 2 Release - Expected Nov 2016
 * Add support for slow / fast update rings.
 * Add support for choosing toolchain installation location.
 * Add support for pinning debug variables.
@@ -61,9 +61,9 @@
 * Add c/c++ find all references.
 * Open raw directory... so we can be used as an editor.
 * Project template for Raspberry PI Bare metal
-* Project template for BitThunder
+* Project template for BitThunder [In Progress]
 
-## Beta Release
+## Release 1 - Jan 2017
 * Add support for MSBUILD solution format.
 * Add support for .NET languages. Roslyn
 * Add support for Perspex project type.
@@ -73,8 +73,6 @@
 * Add support for LLILUM
 * Project template for Arduino
 * Project template for PIC32
-
-## Release Candidate
 * Add support for .NET debugger. DB7... MIEngine project might help with this.
 
 
