@@ -1,4 +1,8 @@
-At these early stages we are relying on Perspex nightly builds. To get these please follow the instructions found here:
-https://github.com/Perspex/Perspex/wiki/Using-nightly-build-feed
+At these early stages we are relying on Avalonia nightly builds. 
+
+To get these please follow the instructions found here: https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed
+
+Then you need to add another Package source for Avalonia XamlBehaviors, the url to add is:
+https://www.myget.org/F/xamlbehaviors-nightly/api/v2
 
 Once this has been done you should now be able to build the Avalon studio project.
