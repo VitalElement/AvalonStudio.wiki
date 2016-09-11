@@ -42,3 +42,6 @@ Approved Packages - Approved 3rd Party Packages
 Unofficial Packages - Packages made by 3rd parties, but not tested by us.
 
 Each feed will be a package index with different levels of management. Official packages will display a Gold Star, Approved will display Star of another colour, and Unoffical packages no star.
+
+# Installing a Package
+1. Get the tags from
