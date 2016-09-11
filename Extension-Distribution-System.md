@@ -43,6 +43,14 @@ This will allow the application to filter tags that relate to the platform its r
 Packages should be cloned into
 /AppData/Packages/PackageReference/Tag/Platform-Branch
 
+# Package File System
+Packages will be able to store data in
+/AppData/Packages/PackageReference/Data
+
+and 
+
+/AppData/Packates/PackageReference/Tag/Platform-Branch/Data
+
 Packages will be shallow cloned, so minimal code download is done.
 
 # Feeds
