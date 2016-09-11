@@ -5,8 +5,14 @@ The package indexes will provide the following information:
 * Package Name
 * Package Description
 * Package Author
+* Package Category
 * Package git URL
 * Excluded Tags (this can be used to block specific tags, or exclude them by wildcard, and <*-v3 would exclude all tags less than v3.
+
+Package reference will be:
+[Author].[Category].[Name]
+i.e.
+AvalonStudio.Toolchains.Clang
 
 Format will be Json.
 
