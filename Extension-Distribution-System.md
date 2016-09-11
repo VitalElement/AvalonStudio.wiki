@@ -2,7 +2,7 @@ A lot of the following information also relates to distribution of AS itself.
 
 # Package Index Entry
 The package indexes will provide the following information:
-* Package Name
+* Package Name (Must be unique in entire ecosystem)
 * Package Description
 * Package Author
 * Package Category
