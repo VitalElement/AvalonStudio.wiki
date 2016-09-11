@@ -37,9 +37,9 @@ Packages will be shallow cloned, so minimal code download is done.
 
 # Feeds
 It is proposed there will be 3 feeds, although only 1 list in the UI.
-Official Packages - All VitalElement and AvalonStudio written packages.
-Approved Packages - Approved 3rd Party Packages
-Unofficial Packages - Packages made by 3rd parties, but not tested by us.
+1. Official Packages - All VitalElement and AvalonStudio written packages.
+2. Approved Packages - Approved 3rd Party Packages
+3. Unofficial Packages - Packages made by 3rd parties, but not tested by us. Managed by via vitalelement website.
 
 Each feed will be a package index with different levels of management. Official packages will display a Gold Star, Approved will display Star of another colour, and Unoffical packages no star.
 
