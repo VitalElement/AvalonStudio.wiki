@@ -25,8 +25,7 @@ Windows-Stable-1.0.0
 
 OSX-PreRelease-1.0.9b
 
-Latest tag will be added to latest version like this:
-Windows-Stable-1.0.0-latest, when updating release, the old latest tag will be deleted and added to new one.
+Latest version will be highest version in with Release ring.
 
 This will allow the application to filter tags that relate to the platform its running on, and stable or pre-release, and then list the version.
 
