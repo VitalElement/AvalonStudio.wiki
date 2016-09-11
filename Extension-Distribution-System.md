@@ -45,4 +45,9 @@ Unofficial Packages - Packages made by 3rd parties, but not tested by us.
 Each feed will be a package index with different levels of management. Official packages will display a Gold Star, Approved will display Star of another colour, and Unoffical packages no star.
 
 # Installing a Package
-1. Get the tags from
+1. Get the tags from the remote repo git ls-remote --tags
+2. Filter all the tags by environment
+3. Filter all the tags that don't contain pre-release by default.
+4. Select a tag
+
+
