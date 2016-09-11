@@ -31,7 +31,7 @@ This will allow the application to filter tags that relate to the platform its r
 
 # Cloning Packages
 Packages should be cloned into
-/AppData/Packages/FeedName/PackageName/Version/
+/AppData/Packages/PackageReference/Tag/
 
 Packages will be shallow cloned, so minimal code download is done.
 
