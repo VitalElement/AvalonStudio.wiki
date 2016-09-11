@@ -23,7 +23,7 @@ Format will be like this...
 i.e.
 Windows-Stable-1.0.0
 
-OSX-Pre-Release-1.0.9b
+OSX-PreRelease-1.0.9b
 
 Latest tag will be added to latest version like this:
 Windows-Stable-1.0.0-latest, when updating release, the old latest tag will be deleted and added to new one.
