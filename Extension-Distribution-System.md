@@ -18,20 +18,30 @@ Format will be Json.
 
 # Package Repository Tags
 Format will be like this...
-[Environment]-[Ring]-[Version]
+v[Version]-[Ring]-[Environment]
 
 i.e.
-Windows-Stable-1.0.0
+v1.0.0-Stable-Common
+v1.0.0-Stable-Windows
+v0.9.0-Stable-Common
+v0.9.0-Stable-Windows
+v0.9.0-Stable-Linux
 
-OSX-PreRelease-1.0.9b
+v1.0.0-Stable-Common
+v0.9.0-Stable-Common
+
+1.0.9-PreRelease-Osx
 
 Latest version will be highest version in with Release ring.
 
 This will allow the application to filter tags that relate to the platform its running on, and stable or pre-release, and then list the version.
 
+# Repository Layout
+
+
 # Cloning Packages
 Packages should be cloned into
-/AppData/Packages/PackageReference/Tag/
+/AppData/Packages/PackageReference/Tag/Platform-Branch
 
 Packages will be shallow cloned, so minimal code download is done.
 
