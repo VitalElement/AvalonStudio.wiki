@@ -1,6 +1,6 @@
 A lot of the following information also relates to distribution of AS itself.
 
-Package Index
+# Package Index
 The package indexes will provide the following information:
 * Package Name
 * Package Description
@@ -16,7 +16,7 @@ AvalonStudio.Toolchains.Clang
 
 Format will be Json.
 
-Package Repository Tags
+# Package Repository Tags
 Format will be like this...
 [Environment]-[Ring]-[Version]
 
@@ -29,13 +29,13 @@ Windows-Stable-1.0.0-latest, when updating release, the old latest tag will be d
 
 This will allow the application to filter tags that relate to the platform its running on, and stable or pre-release, and then list the version.
 
-Cloning Packages
+# Cloning Packages
 Packages should be cloned into
 /AppData/Packages/FeedName/PackageName/Version/
 
 Packages will be shallow cloned, so minimal code download is done.
 
-Feeds
+# Feeds
 It is proposed there will be 3 feeds, although only 1 list in the UI.
 Official Packages - All VitalElement and AvalonStudio written packages.
 Approved Packages - Approved 3rd Party Packages
