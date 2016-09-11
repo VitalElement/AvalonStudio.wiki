@@ -1,6 +1,6 @@
 A lot of the following information also relates to distribution of AS itself.
 
-# Package Index
+# Package Index Entry
 The package indexes will provide the following information:
 * Package Name
 * Package Description
