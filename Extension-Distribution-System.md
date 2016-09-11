@@ -38,10 +38,17 @@ Packages will be shallow cloned, so minimal code download is done.
 # Feeds
 It is proposed there will be 3 feeds, although only 1 list in the UI.
 1. Official Packages - All VitalElement and AvalonStudio written packages.
+
 2. Approved Packages - Approved 3rd Party Packages
+
 3. Unofficial Packages - Packages made by 3rd parties, but not tested by us. Managed by via vitalelement website.
 
 Each feed will be a package index with different levels of management. Official packages will display a Gold Star, Approved will display Star of another colour, and Unoffical packages no star.
+
+AvalonStudio cannot be forked or distributed with any of the above 3 feeds removed.
+Although they will be allowed to disable unofficial packages.
+
+Distributions and end users can add extra feeds from sources unknown to vital element or Avalon studio.
 
 # Installing a Package
 1. Get the tags from the remote repo git ls-remote --tags
