@@ -4,6 +4,8 @@ Avalon Studio is a cross-platform IDE built on [AvaloniaUI](https://github.com/A
 
 You can get the latest, bleeding-edge build here: <https://ci.appveyor.com/api/projects/danwalmsley/avalonstudio/artifacts/AvalonStudio.zip>
 
+To run on an OS other than Windows, you need [Mono](http://www.mono-project.com/download/).
+
 Here is an early preview of what is coming.
 ![](https://files.gitter.im/danwalmsley/wXSg/blob)
 
