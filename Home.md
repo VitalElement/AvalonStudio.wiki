@@ -1,6 +1,6 @@
 Welcome to the AvalonStudio wiki!
 
-Avalon Studio is a cross-platform IDE built on [AvaloniaUI](https://github.com/AvaloniaUI/Avalonia).
+Avalon Studio is a free and open source cross-platform IDE built on [AvaloniaUI](https://github.com/AvaloniaUI/Avalonia).
 
 You can get the latest, bleeding-edge build here: <https://ci.appveyor.com/api/projects/danwalmsley/avalonstudio/artifacts/AvalonStudio.zip>
 Note that this will also include possibly unstable WIP pull requests!
