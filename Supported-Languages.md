@@ -8,4 +8,4 @@ This is a brief list of currently supported languages that the editor recognizes
 - XML/XAML: ???
 - JSON: Not yet implemented, but planned.
 - D: ???
-- TypeScript: TypeScript support is in progress (`typescript-support`) branch. It is quite usable in the IDE, though there are still some issues with highlighting and autocompletion, though both work to  some extent. Building is supported through `tsc`, and running is supported through `IridiumJS` (a fork of `JINT`), but debugging is not supported.
+- TypeScript: TypeScript is now quite usable in the IDE! Building is supported through `tsc`, and running is supported through `IridiumJS` (a fork of `JINT`), but debugging is not yet supported. To get started with TypeScript, install Node.js and the TypeScript compiler: `npm install -g typescript`.
