@@ -15,6 +15,7 @@ Toolchain versions can be specified in the following mode:
 ```
 "ToolchainVersion": "",
 ```
+This is also the case when no toolchain version is defined.
 
 * Use a specific version
 
