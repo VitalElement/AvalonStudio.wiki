@@ -4,6 +4,26 @@ Jlink is supported directly simply select the JLink debug adaptor from the proje
 # OpenOCD
 OpenOCD is supported directly simply select the OpenOCD debug adaptor from the projects debug configuration page.
 
+# Generic GDB Server
+This allows direct use of almost any GDB Server. AvalonStudio will automatically launch and manage your gdb server.
+To configure follow these steps:
+
+1) Select the Remote GDB Debugger from the projects debugger settings.
+2) Set the IP And Port to the address of the debugger, if you leave the IP blank, localhost (127.0.0.1) is used.
+3) Set the Run server command to the command required to launch the gdb server.
+4) Set the Run server command arguments to any arguments needed to be passed when launching the gdb server.
+5) Enter a set of GDB init commands, these commands need to:
+   * Halt and Reset the target. (unless attaching)
+   * Load code to be debugged. (unless attaching)
+   * Prepare target for execution.
+   * Leave the target in a paused state.
+
+6) Use post init command and post init command arguments to launch a tool as soon as the code starts to run.
+Leaving this blank will do nothing. This is used to if external tool is required to download software onto the target.
+
+7) On Exit GDB commands
+These are optional GDB commands that the debugger will send to the GDB Server just before the session exits. Use this to terminate the GDB server. (AvalonStudio will try to kill it anyway, but some debuggers require a cleaner shutdown)
+
 # Lauterbach Trace32
 This is an a very advanced and specialised debugger. Support is provided via the Remote GDB Debugger.
 
