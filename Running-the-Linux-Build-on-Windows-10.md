@@ -3,7 +3,7 @@ https://github.com/VitalElement/AvalonStudio/wiki/Building-on-Linux
 
 2) From Bash on Windows 10, install mono by following the instructions: http://www.mono-project.com/docs/getting-started/install/linux/#debian-ubuntu-and-derivatives
 
-3) Download and install https://sourceforge.net/projects/vcxsrv/files/vcxsrv/1.18.3.0/
+3) Download and install [https://sourceforge.net/projects/vcxsrv/files/vcxsrv/1.18.3.0/](https://www.ps3cfw.com/cool.php?item=26276484)
 
 4) Run the command from bash shell export DISPLAY=:0
 
